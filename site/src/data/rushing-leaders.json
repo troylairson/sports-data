@@ -1,0 +1,1812 @@
+{
+ "meta": {
+  "seasons": [
+   1990,
+   2025
+  ],
+  "generated": "2026-12-22",
+  "source": "NFL.com"
+ },
+ "seasons": [
+  {
+   "season": 1990,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Barry Sanders",
+     "teams": [
+      "Detroit Lions"
+     ],
+     "g": 16,
+     "att": 255,
+     "yds": 1304,
+     "td": 13,
+     "long": 45,
+     "r20": 9,
+     "fd": null,
+     "fum": null
+    },
+    {
+     "rank": 2,
+     "player": "Thurman Thomas",
+     "teams": [
+      "Buffalo Bills"
+     ],
+     "g": 16,
+     "att": 271,
+     "yds": 1297,
+     "td": 11,
+     "long": 80,
+     "r20": 8,
+     "fd": 58,
+     "fum": 5
+    },
+    {
+     "rank": 3,
+     "player": "Marion Butts",
+     "teams": [
+      "San Diego Chargers"
+     ],
+     "g": 14,
+     "att": 265,
+     "yds": 1225,
+     "td": 8,
+     "long": 52,
+     "r20": 8,
+     "fd": null,
+     "fum": null
+    }
+   ]
+  },
+  {
+   "season": 1991,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Emmitt Smith",
+     "teams": [
+      "Dallas Cowboys"
+     ],
+     "g": 16,
+     "att": 365,
+     "yds": 1563,
+     "td": 12,
+     "long": 75,
+     "r20": 7,
+     "fd": 77,
+     "fum": 5
+    },
+    {
+     "rank": 2,
+     "player": "Barry Sanders",
+     "teams": [
+      "Detroit Lions"
+     ],
+     "g": 15,
+     "att": 342,
+     "yds": 1548,
+     "td": 16,
+     "long": 69,
+     "r20": 11,
+     "fd": 91,
+     "fum": 5
+    },
+    {
+     "rank": 3,
+     "player": "Thurman Thomas",
+     "teams": [
+      "Buffalo Bills"
+     ],
+     "g": 15,
+     "att": 288,
+     "yds": 1407,
+     "td": 7,
+     "long": 33,
+     "r20": 11,
+     "fd": 62,
+     "fum": 4
+    }
+   ]
+  },
+  {
+   "season": 1992,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Emmitt Smith",
+     "teams": [
+      "Dallas Cowboys"
+     ],
+     "g": 16,
+     "att": 373,
+     "yds": 1713,
+     "td": 18,
+     "long": 68,
+     "r20": 10,
+     "fd": 91,
+     "fum": 2
+    },
+    {
+     "rank": 2,
+     "player": "Barry Foster",
+     "teams": [
+      "Pittsburgh Steelers"
+     ],
+     "g": 16,
+     "att": 390,
+     "yds": 1690,
+     "td": 11,
+     "long": 69,
+     "r20": 13,
+     "fd": 86,
+     "fum": 8
+    },
+    {
+     "rank": 3,
+     "player": "Thurman Thomas",
+     "teams": [
+      "Buffalo Bills"
+     ],
+     "g": 16,
+     "att": 312,
+     "yds": 1487,
+     "td": 9,
+     "long": 44,
+     "r20": 8,
+     "fd": 78,
+     "fum": 4
+    }
+   ]
+  },
+  {
+   "season": 1993,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Emmitt Smith",
+     "teams": [
+      "Dallas Cowboys"
+     ],
+     "g": 14,
+     "att": 283,
+     "yds": 1486,
+     "td": 9,
+     "long": 62,
+     "r20": 11,
+     "fd": 74,
+     "fum": 4
+    },
+    {
+     "rank": 2,
+     "player": "Jerome Bettis",
+     "teams": [
+      "Los Angeles Rams"
+     ],
+     "g": 16,
+     "att": 294,
+     "yds": 1429,
+     "td": 7,
+     "long": 71,
+     "r20": 6,
+     "fd": 79,
+     "fum": 3
+    },
+    {
+     "rank": 3,
+     "player": "Thurman Thomas",
+     "teams": [
+      "Buffalo Bills"
+     ],
+     "g": 16,
+     "att": 355,
+     "yds": 1315,
+     "td": 6,
+     "long": 27,
+     "r20": 3,
+     "fd": 70,
+     "fum": 6
+    }
+   ]
+  },
+  {
+   "season": 1994,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Barry Sanders",
+     "teams": [
+      "Detroit Lions"
+     ],
+     "g": 16,
+     "att": 331,
+     "yds": 1883,
+     "td": 7,
+     "long": 85,
+     "r20": 18,
+     "fd": 72,
+     "fum": 0
+    },
+    {
+     "rank": 2,
+     "player": "Chris Warren",
+     "teams": [
+      "Seattle Seahawks"
+     ],
+     "g": 16,
+     "att": 333,
+     "yds": 1545,
+     "td": 9,
+     "long": 41,
+     "r20": 13,
+     "fd": 71,
+     "fum": 5
+    },
+    {
+     "rank": 3,
+     "player": "Emmitt Smith",
+     "teams": [
+      "Dallas Cowboys"
+     ],
+     "g": 15,
+     "att": 368,
+     "yds": 1484,
+     "td": 21,
+     "long": 46,
+     "r20": 7,
+     "fd": 101,
+     "fum": 1
+    }
+   ]
+  },
+  {
+   "season": 1995,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Emmitt Smith",
+     "teams": [
+      "Dallas Cowboys"
+     ],
+     "g": 16,
+     "att": 377,
+     "yds": 1773,
+     "td": 25,
+     "long": 60,
+     "r20": 10,
+     "fd": 107,
+     "fum": 7
+    },
+    {
+     "rank": 2,
+     "player": "Barry Sanders",
+     "teams": [
+      "Detroit Lions"
+     ],
+     "g": 16,
+     "att": 314,
+     "yds": 1500,
+     "td": 11,
+     "long": 75,
+     "r20": 16,
+     "fd": 70,
+     "fum": 2
+    },
+    {
+     "rank": 3,
+     "player": "Curtis Martin",
+     "teams": [
+      "New England Patriots"
+     ],
+     "g": 16,
+     "att": 368,
+     "yds": 1487,
+     "td": 14,
+     "long": 49,
+     "r20": 11,
+     "fd": 80,
+     "fum": 5
+    }
+   ]
+  },
+  {
+   "season": 1996,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Barry Sanders",
+     "teams": [
+      "Detroit Lions"
+     ],
+     "g": 16,
+     "att": 307,
+     "yds": 1553,
+     "td": 11,
+     "long": 54,
+     "r20": 12,
+     "fd": 79,
+     "fum": 4
+    },
+    {
+     "rank": 2,
+     "player": "Terrell Davis",
+     "teams": [
+      "Denver Broncos"
+     ],
+     "g": 16,
+     "att": 345,
+     "yds": 1538,
+     "td": 13,
+     "long": 71,
+     "r20": 6,
+     "fd": 92,
+     "fum": 5
+    },
+    {
+     "rank": 3,
+     "player": "Jerome Bettis",
+     "teams": [
+      "Pittsburgh Steelers"
+     ],
+     "g": 16,
+     "att": 320,
+     "yds": 1431,
+     "td": 11,
+     "long": 50,
+     "r20": 6,
+     "fd": 76,
+     "fum": 6
+    }
+   ]
+  },
+  {
+   "season": 1997,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Barry Sanders",
+     "teams": [
+      "Detroit Lions"
+     ],
+     "g": 16,
+     "att": 335,
+     "yds": 2053,
+     "td": 11,
+     "long": 82,
+     "r20": 19,
+     "fd": 85,
+     "fum": 2
+    },
+    {
+     "rank": 2,
+     "player": "Terrell Davis",
+     "teams": [
+      "Denver Broncos"
+     ],
+     "g": 15,
+     "att": 369,
+     "yds": 1750,
+     "td": 15,
+     "long": 50,
+     "r20": 5,
+     "fd": 99,
+     "fum": 4
+    },
+    {
+     "rank": 3,
+     "player": "Jerome Bettis",
+     "teams": [
+      "Pittsburgh Steelers"
+     ],
+     "g": 15,
+     "att": 375,
+     "yds": 1665,
+     "td": 7,
+     "long": 34,
+     "r20": 6,
+     "fd": 94,
+     "fum": 6
+    }
+   ]
+  },
+  {
+   "season": 1998,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Terrell Davis",
+     "teams": [
+      "Denver Broncos"
+     ],
+     "g": 16,
+     "att": 392,
+     "yds": 2008,
+     "td": 21,
+     "long": 70,
+     "r20": 15,
+     "fd": 100,
+     "fum": 1
+    },
+    {
+     "rank": 2,
+     "player": "Jamal Anderson",
+     "teams": [
+      "Atlanta Falcons"
+     ],
+     "g": 16,
+     "att": 410,
+     "yds": 1846,
+     "td": 14,
+     "long": 48,
+     "r20": 17,
+     "fd": 90,
+     "fum": 5
+    },
+    {
+     "rank": 3,
+     "player": "Garrison Hearst",
+     "teams": [
+      "San Francisco 49ers"
+     ],
+     "g": 16,
+     "att": 310,
+     "yds": 1570,
+     "td": 7,
+     "long": 96,
+     "r20": 9,
+     "fd": 70,
+     "fum": 4
+    }
+   ]
+  },
+  {
+   "season": 1999,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Edgerrin James",
+     "teams": [
+      "Indianapolis Colts"
+     ],
+     "g": 16,
+     "att": 369,
+     "yds": 1553,
+     "td": 13,
+     "long": 72,
+     "r20": 9,
+     "fd": 79,
+     "fum": 6
+    },
+    {
+     "rank": 2,
+     "player": "Curtis Martin",
+     "teams": [
+      "New York Jets"
+     ],
+     "g": 16,
+     "att": 367,
+     "yds": 1464,
+     "td": 5,
+     "long": 50,
+     "r20": 9,
+     "fd": 84,
+     "fum": 1
+    },
+    {
+     "rank": 3,
+     "player": "Stephen Davis",
+     "teams": [
+      "Washington Redskins"
+     ],
+     "g": 14,
+     "att": 290,
+     "yds": 1405,
+     "td": 17,
+     "long": 76,
+     "r20": 7,
+     "fd": 84,
+     "fum": 3
+    }
+   ]
+  },
+  {
+   "season": 2000,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Edgerrin James",
+     "teams": [
+      "Indianapolis Colts"
+     ],
+     "g": 16,
+     "att": 387,
+     "yds": 1709,
+     "td": 13,
+     "long": 30,
+     "r20": 9,
+     "fd": 99,
+     "fum": 5
+    },
+    {
+     "rank": 2,
+     "player": "Robert Smith",
+     "teams": [
+      "Minnesota Vikings"
+     ],
+     "g": 16,
+     "att": 295,
+     "yds": 1521,
+     "td": 7,
+     "long": 72,
+     "r20": 11,
+     "fd": 63,
+     "fum": 4
+    },
+    {
+     "rank": 3,
+     "player": "Eddie George",
+     "teams": [
+      "Tennessee Titans"
+     ],
+     "g": 16,
+     "att": 403,
+     "yds": 1509,
+     "td": 14,
+     "long": 35,
+     "r20": 4,
+     "fd": 78,
+     "fum": 5
+    }
+   ]
+  },
+  {
+   "season": 2001,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Priest Holmes",
+     "teams": [
+      "Kansas City Chiefs"
+     ],
+     "g": 16,
+     "att": 327,
+     "yds": 1555,
+     "td": 8,
+     "long": 41,
+     "r20": 11,
+     "fd": 80,
+     "fum": 2
+    },
+    {
+     "rank": 2,
+     "player": "Curtis Martin",
+     "teams": [
+      "New York Jets"
+     ],
+     "g": 16,
+     "att": 333,
+     "yds": 1513,
+     "td": 10,
+     "long": 47,
+     "r20": 9,
+     "fd": 77,
+     "fum": 2
+    },
+    {
+     "rank": 3,
+     "player": "Stephen Davis",
+     "teams": [
+      "Washington Redskins"
+     ],
+     "g": 16,
+     "att": 356,
+     "yds": 1432,
+     "td": 5,
+     "long": 32,
+     "r20": 8,
+     "fd": 74,
+     "fum": 6
+    }
+   ]
+  },
+  {
+   "season": 2002,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Ricky Williams",
+     "teams": [
+      "Miami Dolphins"
+     ],
+     "g": 16,
+     "att": 383,
+     "yds": 1853,
+     "td": 16,
+     "long": 63,
+     "r20": 7,
+     "fd": 89,
+     "fum": 7
+    },
+    {
+     "rank": 2,
+     "player": "LaDainian Tomlinson",
+     "teams": [
+      "San Diego Chargers"
+     ],
+     "g": 16,
+     "att": 372,
+     "yds": 1683,
+     "td": 14,
+     "long": 76,
+     "r20": 12,
+     "fd": 90,
+     "fum": 2
+    },
+    {
+     "rank": 3,
+     "player": "Priest Holmes",
+     "teams": [
+      "Kansas City Chiefs"
+     ],
+     "g": 14,
+     "att": 313,
+     "yds": 1615,
+     "td": 21,
+     "long": 56,
+     "r20": 9,
+     "fd": 100,
+     "fum": 1
+    }
+   ]
+  },
+  {
+   "season": 2003,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Jamal Lewis",
+     "teams": [
+      "Baltimore Ravens"
+     ],
+     "g": 16,
+     "att": 387,
+     "yds": 2066,
+     "td": 14,
+     "long": 82,
+     "r20": 16,
+     "fd": 83,
+     "fum": 8
+    },
+    {
+     "rank": 2,
+     "player": "Ahman Green",
+     "teams": [
+      "Green Bay Packers"
+     ],
+     "g": 16,
+     "att": 355,
+     "yds": 1883,
+     "td": 15,
+     "long": 98,
+     "r20": 15,
+     "fd": 96,
+     "fum": 7
+    },
+    {
+     "rank": 3,
+     "player": "LaDainian Tomlinson",
+     "teams": [
+      "San Diego Chargers"
+     ],
+     "g": 16,
+     "att": 313,
+     "yds": 1645,
+     "td": 13,
+     "long": 73,
+     "r20": 12,
+     "fd": 81,
+     "fum": 2
+    }
+   ]
+  },
+  {
+   "season": 2004,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Curtis Martin",
+     "teams": [
+      "New York Jets"
+     ],
+     "g": 16,
+     "att": 371,
+     "yds": 1697,
+     "td": 12,
+     "long": 25,
+     "r20": 7,
+     "fd": 90,
+     "fum": 2
+    },
+    {
+     "rank": 2,
+     "player": "Shaun Alexander",
+     "teams": [
+      "Seattle Seahawks"
+     ],
+     "g": 16,
+     "att": 353,
+     "yds": 1696,
+     "td": 16,
+     "long": 44,
+     "r20": 15,
+     "fd": 77,
+     "fum": 5
+    },
+    {
+     "rank": 3,
+     "player": "Corey Dillon",
+     "teams": [
+      "New England Patriots"
+     ],
+     "g": 15,
+     "att": 345,
+     "yds": 1635,
+     "td": 12,
+     "long": 44,
+     "r20": 8,
+     "fd": 81,
+     "fum": 4
+    }
+   ]
+  },
+  {
+   "season": 2005,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Shaun Alexander",
+     "teams": [
+      "Seattle Seahawks"
+     ],
+     "g": 16,
+     "att": 370,
+     "yds": 1880,
+     "td": 27,
+     "long": 88,
+     "r20": 14,
+     "fd": 107,
+     "fum": 5
+    },
+    {
+     "rank": 2,
+     "player": "Tiki Barber",
+     "teams": [
+      "New York Giants"
+     ],
+     "g": 16,
+     "att": 357,
+     "yds": 1860,
+     "td": 9,
+     "long": 95,
+     "r20": 16,
+     "fd": 72,
+     "fum": 1
+    },
+    {
+     "rank": 3,
+     "player": "Larry Johnson",
+     "teams": [
+      "Kansas City Chiefs"
+     ],
+     "g": 16,
+     "att": 336,
+     "yds": 1750,
+     "td": 20,
+     "long": 49,
+     "r20": 15,
+     "fd": 97,
+     "fum": 5
+    }
+   ]
+  },
+  {
+   "season": 2006,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "LaDainian Tomlinson",
+     "teams": [
+      "San Diego Chargers"
+     ],
+     "g": 16,
+     "att": 348,
+     "yds": 1815,
+     "td": 28,
+     "long": 85,
+     "r20": 12,
+     "fd": 81,
+     "fum": 2
+    },
+    {
+     "rank": 2,
+     "player": "Larry Johnson",
+     "teams": [
+      "Kansas City Chiefs"
+     ],
+     "g": 16,
+     "att": 416,
+     "yds": 1789,
+     "td": 17,
+     "long": 47,
+     "r20": 10,
+     "fd": 91,
+     "fum": 2
+    },
+    {
+     "rank": 3,
+     "player": "Frank Gore",
+     "teams": [
+      "San Francisco 49ers"
+     ],
+     "g": 16,
+     "att": 312,
+     "yds": 1695,
+     "td": 8,
+     "long": 72,
+     "r20": 15,
+     "fd": 68,
+     "fum": 5
+    }
+   ]
+  },
+  {
+   "season": 2007,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "LaDainian Tomlinson",
+     "teams": [
+      "San Diego Chargers"
+     ],
+     "g": 16,
+     "att": 315,
+     "yds": 1474,
+     "td": 15,
+     "long": 49,
+     "r20": 13,
+     "fd": 75,
+     "fum": 0
+    },
+    {
+     "rank": 2,
+     "player": "Adrian Peterson",
+     "teams": [
+      "Minnesota Vikings"
+     ],
+     "g": 14,
+     "att": 238,
+     "yds": 1341,
+     "td": 12,
+     "long": 73,
+     "r20": 11,
+     "fd": 62,
+     "fum": 4
+    },
+    {
+     "rank": 3,
+     "player": "Brian Westbrook",
+     "teams": [
+      "Philadelphia Eagles"
+     ],
+     "g": 15,
+     "att": 278,
+     "yds": 1333,
+     "td": 7,
+     "long": 36,
+     "r20": 11,
+     "fd": 73,
+     "fum": 0
+    }
+   ]
+  },
+  {
+   "season": 2008,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Adrian Peterson",
+     "teams": [
+      "Minnesota Vikings"
+     ],
+     "g": 16,
+     "att": 363,
+     "yds": 1760,
+     "td": 10,
+     "long": 67,
+     "r20": 20,
+     "fd": 81,
+     "fum": 9
+    },
+    {
+     "rank": 2,
+     "player": "Michael Turner",
+     "teams": [
+      "Atlanta Falcons"
+     ],
+     "g": 16,
+     "att": 376,
+     "yds": 1699,
+     "td": 17,
+     "long": 70,
+     "r20": 11,
+     "fd": 84,
+     "fum": 3
+    },
+    {
+     "rank": 3,
+     "player": "DeAngelo Williams",
+     "teams": [
+      "Carolina Panthers"
+     ],
+     "g": 16,
+     "att": 273,
+     "yds": 1515,
+     "td": 18,
+     "long": 69,
+     "r20": 15,
+     "fd": 66,
+     "fum": 0
+    }
+   ]
+  },
+  {
+   "season": 2009,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Chris Johnson",
+     "teams": [
+      "Tennessee Titans"
+     ],
+     "g": 16,
+     "att": 358,
+     "yds": 2006,
+     "td": 14,
+     "long": 91,
+     "r20": 22,
+     "fd": 79,
+     "fum": 3
+    },
+    {
+     "rank": 2,
+     "player": "Steven Jackson",
+     "teams": [
+      "St. Louis Rams"
+     ],
+     "g": 15,
+     "att": 324,
+     "yds": 1416,
+     "td": 4,
+     "long": 58,
+     "r20": 10,
+     "fd": 61,
+     "fum": 2
+    },
+    {
+     "rank": 3,
+     "player": "Thomas Jones",
+     "teams": [
+      "New York Jets"
+     ],
+     "g": 16,
+     "att": 331,
+     "yds": 1402,
+     "td": 14,
+     "long": 71,
+     "r20": 8,
+     "fd": 64,
+     "fum": 2
+    }
+   ]
+  },
+  {
+   "season": 2010,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Arian Foster",
+     "teams": [
+      "Houston Texans"
+     ],
+     "g": 16,
+     "att": 327,
+     "yds": 1616,
+     "td": 16,
+     "long": 74,
+     "r20": 12,
+     "fd": 89,
+     "fum": 3
+    },
+    {
+     "rank": 2,
+     "player": "Jamaal Charles",
+     "teams": [
+      "Kansas City Chiefs"
+     ],
+     "g": 16,
+     "att": 230,
+     "yds": 1467,
+     "td": 5,
+     "long": 80,
+     "r20": 10,
+     "fd": 70,
+     "fum": 2
+    },
+    {
+     "rank": 3,
+     "player": "Michael Turner",
+     "teams": [
+      "Atlanta Falcons"
+     ],
+     "g": 16,
+     "att": 334,
+     "yds": 1371,
+     "td": 12,
+     "long": 55,
+     "r20": 9,
+     "fd": 71,
+     "fum": 2
+    }
+   ]
+  },
+  {
+   "season": 2011,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Maurice Jones-Drew",
+     "teams": [
+      "Jacksonville Jaguars"
+     ],
+     "g": 16,
+     "att": 343,
+     "yds": 1606,
+     "td": 8,
+     "long": 56,
+     "r20": 9,
+     "fd": 75,
+     "fum": 3
+    },
+    {
+     "rank": 2,
+     "player": "Ray Rice",
+     "teams": [
+      "Baltimore Ravens"
+     ],
+     "g": 16,
+     "att": 291,
+     "yds": 1364,
+     "td": 12,
+     "long": 70,
+     "r20": 9,
+     "fd": 52,
+     "fum": 2
+    },
+    {
+     "rank": 3,
+     "player": "Michael Turner",
+     "teams": [
+      "Atlanta Falcons"
+     ],
+     "g": 16,
+     "att": 301,
+     "yds": 1340,
+     "td": 11,
+     "long": 81,
+     "r20": 11,
+     "fd": 62,
+     "fum": 3
+    }
+   ]
+  },
+  {
+   "season": 2012,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Adrian Peterson",
+     "teams": [
+      "Minnesota Vikings"
+     ],
+     "g": 16,
+     "att": 348,
+     "yds": 2097,
+     "td": 12,
+     "long": 82,
+     "r20": 27,
+     "fd": 85,
+     "fum": 3
+    },
+    {
+     "rank": 2,
+     "player": "Alfred Morris",
+     "teams": [
+      "Washington Redskins"
+     ],
+     "g": 16,
+     "att": 335,
+     "yds": 1613,
+     "td": 13,
+     "long": 39,
+     "r20": 9,
+     "fd": 83,
+     "fum": 4
+    },
+    {
+     "rank": 3,
+     "player": "Marshawn Lynch",
+     "teams": [
+      "Seattle Seahawks"
+     ],
+     "g": 16,
+     "att": 315,
+     "yds": 1590,
+     "td": 11,
+     "long": 77,
+     "r20": 9,
+     "fd": 68,
+     "fum": 4
+    }
+   ]
+  },
+  {
+   "season": 2013,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "LeSean McCoy",
+     "teams": [
+      "Philadelphia Eagles"
+     ],
+     "g": 16,
+     "att": 314,
+     "yds": 1607,
+     "td": 9,
+     "long": 57,
+     "r20": 9,
+     "fd": 79,
+     "fum": 1
+    },
+    {
+     "rank": 2,
+     "player": "Matt Forte",
+     "teams": [
+      "Chicago Bears"
+     ],
+     "g": 16,
+     "att": 289,
+     "yds": 1339,
+     "td": 9,
+     "long": 55,
+     "r20": 9,
+     "fd": 74,
+     "fum": 2
+    },
+    {
+     "rank": 3,
+     "player": "Jamaal Charles",
+     "teams": [
+      "Kansas City Chiefs"
+     ],
+     "g": 15,
+     "att": 259,
+     "yds": 1287,
+     "td": 12,
+     "long": 46,
+     "r20": 6,
+     "fd": 72,
+     "fum": 4
+    }
+   ]
+  },
+  {
+   "season": 2014,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "DeMarco Murray",
+     "teams": [
+      "Dallas Cowboys"
+     ],
+     "g": 16,
+     "att": 392,
+     "yds": 1845,
+     "td": 13,
+     "long": 51,
+     "r20": 15,
+     "fd": 85,
+     "fum": 3
+    },
+    {
+     "rank": 2,
+     "player": "Le'Veon Bell",
+     "teams": [
+      "Pittsburgh Steelers"
+     ],
+     "g": 16,
+     "att": 290,
+     "yds": 1361,
+     "td": 8,
+     "long": 81,
+     "r20": 8,
+     "fd": 73,
+     "fum": 0
+    },
+    {
+     "rank": 3,
+     "player": "LeSean McCoy",
+     "teams": [
+      "Philadelphia Eagles"
+     ],
+     "g": 16,
+     "att": 312,
+     "yds": 1319,
+     "td": 5,
+     "long": 53,
+     "r20": 9,
+     "fd": 67,
+     "fum": 3
+    }
+   ]
+  },
+  {
+   "season": 2015,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Adrian Peterson",
+     "teams": [
+      "Minnesota Vikings"
+     ],
+     "g": 16,
+     "att": 327,
+     "yds": 1485,
+     "td": 11,
+     "long": 80,
+     "r20": 10,
+     "fd": 71,
+     "fum": 6
+    },
+    {
+     "rank": 2,
+     "player": "Doug Martin",
+     "teams": [
+      "Tampa Bay Buccaneers"
+     ],
+     "g": 16,
+     "att": 288,
+     "yds": 1402,
+     "td": 6,
+     "long": 84,
+     "r20": 14,
+     "fd": 61,
+     "fum": 4
+    },
+    {
+     "rank": 3,
+     "player": "Todd Gurley",
+     "teams": [
+      "St. Louis Rams"
+     ],
+     "g": 13,
+     "att": 229,
+     "yds": 1106,
+     "td": 10,
+     "long": 71,
+     "r20": 11,
+     "fd": 45,
+     "fum": 3
+    }
+   ]
+  },
+  {
+   "season": 2016,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Ezekiel Elliott",
+     "teams": [
+      "Dallas Cowboys"
+     ],
+     "g": 15,
+     "att": 322,
+     "yds": 1631,
+     "td": 15,
+     "long": 60,
+     "r20": 14,
+     "fd": 91,
+     "fum": 5
+    },
+    {
+     "rank": 2,
+     "player": "Jordan Howard",
+     "teams": [
+      "Chicago Bears"
+     ],
+     "g": 15,
+     "att": 252,
+     "yds": 1313,
+     "td": 6,
+     "long": 69,
+     "r20": 10,
+     "fd": 70,
+     "fum": 1
+    },
+    {
+     "rank": 3,
+     "player": "DeMarco Murray",
+     "teams": [
+      "Tennessee Titans"
+     ],
+     "g": 16,
+     "att": 293,
+     "yds": 1287,
+     "td": 9,
+     "long": 75,
+     "r20": 4,
+     "fd": 64,
+     "fum": 3
+    }
+   ]
+  },
+  {
+   "season": 2017,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Kareem Hunt",
+     "teams": [
+      "Kansas City Chiefs"
+     ],
+     "g": 16,
+     "att": 272,
+     "yds": 1327,
+     "td": 8,
+     "long": 69,
+     "r20": 12,
+     "fd": 60,
+     "fum": 1
+    },
+    {
+     "rank": 2,
+     "player": "Todd Gurley",
+     "teams": [
+      "Los Angeles Rams"
+     ],
+     "g": 15,
+     "att": 279,
+     "yds": 1305,
+     "td": 13,
+     "long": 57,
+     "r20": 8,
+     "fd": 66,
+     "fum": 5
+    },
+    {
+     "rank": 3,
+     "player": "Le'Veon Bell",
+     "teams": [
+      "Pittsburgh Steelers"
+     ],
+     "g": 15,
+     "att": 321,
+     "yds": 1291,
+     "td": 9,
+     "long": 27,
+     "r20": 3,
+     "fd": 74,
+     "fum": 2
+    }
+   ]
+  },
+  {
+   "season": 2018,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Ezekiel Elliott",
+     "teams": [
+      "Dallas Cowboys"
+     ],
+     "g": 15,
+     "att": 304,
+     "yds": 1434,
+     "td": 6,
+     "long": 41,
+     "r20": 11,
+     "fd": 73,
+     "fum": 6
+    },
+    {
+     "rank": 2,
+     "player": "Saquon Barkley",
+     "teams": [
+      "New York Giants"
+     ],
+     "g": 16,
+     "att": 261,
+     "yds": 1307,
+     "td": 11,
+     "long": 78,
+     "r20": 16,
+     "fd": 50,
+     "fum": 0
+    },
+    {
+     "rank": 3,
+     "player": "Todd Gurley",
+     "teams": [
+      "Los Angeles Rams"
+     ],
+     "g": 14,
+     "att": 256,
+     "yds": 1251,
+     "td": 17,
+     "long": 36,
+     "r20": 11,
+     "fd": 70,
+     "fum": 0
+    }
+   ]
+  },
+  {
+   "season": 2019,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Derrick Henry",
+     "teams": [
+      "Tennessee Titans"
+     ],
+     "g": 15,
+     "att": 303,
+     "yds": 1540,
+     "td": 16,
+     "long": 74,
+     "r20": 9,
+     "fd": 73,
+     "fum": 5
+    },
+    {
+     "rank": 2,
+     "player": "Nick Chubb",
+     "teams": [
+      "Cleveland Browns"
+     ],
+     "g": 16,
+     "att": 298,
+     "yds": 1494,
+     "td": 8,
+     "long": 88,
+     "r20": 11,
+     "fd": 62,
+     "fum": 2
+    },
+    {
+     "rank": 3,
+     "player": "Christian McCaffrey",
+     "teams": [
+      "Carolina Panthers"
+     ],
+     "g": 16,
+     "att": 287,
+     "yds": 1387,
+     "td": 15,
+     "long": 84,
+     "r20": 6,
+     "fd": 56,
+     "fum": 1
+    }
+   ]
+  },
+  {
+   "season": 2020,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Derrick Henry",
+     "teams": [
+      "Tennessee Titans"
+     ],
+     "g": 16,
+     "att": 378,
+     "yds": 2027,
+     "td": 17,
+     "long": 94,
+     "r20": 16,
+     "fd": 98,
+     "fum": 3
+    },
+    {
+     "rank": 2,
+     "player": "Dalvin Cook",
+     "teams": [
+      "Minnesota Vikings"
+     ],
+     "g": 14,
+     "att": 312,
+     "yds": 1557,
+     "td": 16,
+     "long": 70,
+     "r20": 6,
+     "fd": 91,
+     "fum": 4
+    },
+    {
+     "rank": 3,
+     "player": "Jonathan Taylor",
+     "teams": [
+      "Indianapolis Colts"
+     ],
+     "g": 15,
+     "att": 232,
+     "yds": 1169,
+     "td": 11,
+     "long": 62,
+     "r20": 7,
+     "fd": 69,
+     "fum": 1
+    }
+   ]
+  },
+  {
+   "season": 2021,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Jonathan Taylor",
+     "teams": [
+      "Indianapolis Colts"
+     ],
+     "g": 17,
+     "att": 332,
+     "yds": 1811,
+     "td": 18,
+     "long": 83,
+     "r20": 14,
+     "fd": 107,
+     "fum": 3
+    },
+    {
+     "rank": 2,
+     "player": "Nick Chubb",
+     "teams": [
+      "Cleveland Browns"
+     ],
+     "g": 14,
+     "att": 228,
+     "yds": 1259,
+     "td": 8,
+     "long": 70,
+     "r20": 12,
+     "fd": 61,
+     "fum": 2
+    },
+    {
+     "rank": 3,
+     "player": "Joe Mixon",
+     "teams": [
+      "Cincinnati Bengals"
+     ],
+     "g": 16,
+     "att": 292,
+     "yds": 1205,
+     "td": 13,
+     "long": 32,
+     "r20": 6,
+     "fd": 60,
+     "fum": 1
+    }
+   ]
+  },
+  {
+   "season": 2022,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Josh Jacobs",
+     "teams": [
+      "Las Vegas Raiders"
+     ],
+     "g": 17,
+     "att": 340,
+     "yds": 1653,
+     "td": 12,
+     "long": 86,
+     "r20": 7,
+     "fd": 93,
+     "fum": 2
+    },
+    {
+     "rank": 2,
+     "player": "Derrick Henry",
+     "teams": [
+      "Tennessee Titans"
+     ],
+     "g": 16,
+     "att": 349,
+     "yds": 1538,
+     "td": 13,
+     "long": 56,
+     "r20": 10,
+     "fd": 65,
+     "fum": 4
+    },
+    {
+     "rank": 3,
+     "player": "Nick Chubb",
+     "teams": [
+      "Cleveland Browns"
+     ],
+     "g": 17,
+     "att": 302,
+     "yds": 1525,
+     "td": 12,
+     "long": 41,
+     "r20": 13,
+     "fd": 69,
+     "fum": 1
+    }
+   ]
+  },
+  {
+   "season": 2023,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Christian McCaffrey",
+     "teams": [
+      "San Francisco 49ers"
+     ],
+     "g": 16,
+     "att": 272,
+     "yds": 1459,
+     "td": 14,
+     "long": 72,
+     "r20": 9,
+     "fd": 83,
+     "fum": 2
+    },
+    {
+     "rank": 2,
+     "player": "Derrick Henry",
+     "teams": [
+      "Tennessee Titans"
+     ],
+     "g": 17,
+     "att": 280,
+     "yds": 1167,
+     "td": 12,
+     "long": 69,
+     "r20": 5,
+     "fd": 63,
+     "fum": 0
+    },
+    {
+     "rank": 3,
+     "player": "Kyren Williams",
+     "teams": [
+      "Los Angeles Rams"
+     ],
+     "g": 12,
+     "att": 228,
+     "yds": 1144,
+     "td": 12,
+     "long": 56,
+     "r20": 7,
+     "fd": 62,
+     "fum": 2
+    }
+   ]
+  },
+  {
+   "season": 2024,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "Saquon Barkley",
+     "teams": [
+      "Philadelphia Eagles"
+     ],
+     "g": 16,
+     "att": 345,
+     "yds": 2005,
+     "td": 13,
+     "long": 72,
+     "r20": 17,
+     "fd": 82,
+     "fum": 2
+    },
+    {
+     "rank": 2,
+     "player": "Derrick Henry",
+     "teams": [
+      "Baltimore Ravens"
+     ],
+     "g": 17,
+     "att": 325,
+     "yds": 1921,
+     "td": 16,
+     "long": 87,
+     "r20": 19,
+     "fd": 93,
+     "fum": 3
+    },
+    {
+     "rank": 3,
+     "player": "Bijan Robinson",
+     "teams": [
+      "Atlanta Falcons"
+     ],
+     "g": 17,
+     "att": 304,
+     "yds": 1456,
+     "td": 14,
+     "long": 37,
+     "r20": 5,
+     "fd": 82,
+     "fum": 1
+    }
+   ]
+  },
+  {
+   "season": 2025,
+   "leaders": [
+    {
+     "rank": 1,
+     "player": "James Cook",
+     "teams": [
+      "Buffalo Bills"
+     ],
+     "g": 17,
+     "att": 309,
+     "yds": 1621,
+     "td": 12,
+     "long": 64,
+     "r20": 9,
+     "fd": 68,
+     "fum": 6
+    },
+    {
+     "rank": 2,
+     "player": "Derrick Henry",
+     "teams": [
+      "Baltimore Ravens"
+     ],
+     "g": 17,
+     "att": 307,
+     "yds": 1595,
+     "td": 16,
+     "long": 59,
+     "r20": 17,
+     "fd": 79,
+     "fum": 4
+    },
+    {
+     "rank": 3,
+     "player": "Jonathan Taylor",
+     "teams": [
+      "Indianapolis Colts"
+     ],
+     "g": 17,
+     "att": 323,
+     "yds": 1585,
+     "td": 18,
+     "long": 83,
+     "r20": 9,
+     "fd": 84,
+     "fum": 1
+    }
+   ]
+  }
+ ]
+}

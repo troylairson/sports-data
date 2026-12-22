@@ -9,6 +9,7 @@ pipeline (Python, public data) feeding a static page (Astro + D3).
 |---|---|---|
 | Does the NFL draft build winners? | `site/src/pages/draft/` | `pipeline/build_draft_concept.py` |
 | Pitch velocity and winning (MLB) | `site/src/pages/velocity/` | `pipeline/build_velocity_concept.py` |
+| Football almanac: NFL rushing leaders | `site/src/pages/almanac/` | `pipeline/build_rushing_almanac.py` |
 
 ## Layout
 
@@ -28,6 +29,7 @@ pip install -r pipeline/requirements.txt
 python pipeline/build_draft_concept.py             # 2016–2025 by default
 python pipeline/build_draft_concept.py --last 2026 # add a season
 python pipeline/build_velocity_concept.py          # 2016–2025 by default
+python pipeline/build_rushing_almanac.py           # 1990–2025 by default
 ```
 
 Raw downloads are cached in `pipeline/.cache/` (git-ignored).
@@ -52,3 +54,5 @@ Pushes to `main` deploy to GitHub Pages via `.github/workflows/deploy.yml`
   pitcher leaderboards (CSV export).
 - [MLB Stats API](https://statsapi.mlb.com): standings, team names and
   postseason series.
+- [NFL.com](https://www.nfl.com/stats/player-stats/): official season rushing
+  leaderboards and player career pages (parsed from HTML).
