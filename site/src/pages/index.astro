@@ -2,6 +2,7 @@
 import Base from "../layouts/Base.astro";
 import data from "../data/draft-and-winning.json";
 import velocity from "../data/velocity.json";
+import rushing from "../data/rushing-leaders.json";
 import { summarize } from "../lib/stats.js";
 import { summarize as summarizeVelocity } from "../lib/velocity.js";
 
@@ -10,6 +11,13 @@ const s = summarize(data);
 const v = summarizeVelocity(velocity);
 
 const concepts = [
+  {
+    href: `${base}almanac/`,
+    kicker: "NFL · Football Almanac",
+    title: "NFL Rushing Leaders, Year by Year",
+    dek: `The top three rushers in every season since ${rushing.meta.seasons[0]}, with their teams and full rushing lines, in a table you can sort.`,
+    updated: rushing.meta.generated,
+  },
   {
     href: `${base}velocity/`,
     kicker: "MLB · Velocity",

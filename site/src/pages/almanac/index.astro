@@ -1,0 +1,153 @@
+---
+import Base from "../../layouts/Base.astro";
+import data from "../../data/rushing-leaders.json";
+
+const [first, last] = data.meta.seasons;
+const rows = [...data.seasons].reverse().flatMap((s) =>
+  s.leaders.map((p, i) => ({
+    ...p,
+    season: s.season,
+    firstOfSeason: i === 0,
+    ypc: p.yds / p.att,
+    ypg: p.yds / p.g,
+    team: p.teams.join(" / "),
+  })),
+);
+const big = rows.filter((r) => r.yds >= 2000);
+const counts = new Map<string, number>();
+for (const r of rows) counts.set(r.player, (counts.get(r.player) ?? 0) + 1);
+const mostCount = Math.max(...counts.values());
+const most = new Intl.ListFormat("en").format([...counts.keys()].filter((name) => counts.get(name) === mostCount));
+
+const int = (n: number | null) => (n == null ? "–" : n.toLocaleString("en-US"));
+const lastName = (name: string) => name.replace(/^\S+\s+/, "");
+
+// `dir` is the direction of the first click: names A–Z, numbers high to low.
+const columns = [
+  { key: "season", label: "Year", title: "Season", dir: "desc", num: false, sort: (r) => r.season, text: (r) => r.season },
+  { key: "rank", label: "Rk", title: "Rank in rushing yards that season", dir: "asc", num: true, sort: (r) => r.rank, text: (r) => r.rank },
+  { key: "player", label: "Player", title: "Player, sorted by last name", dir: "asc", num: false, sort: (r) => lastName(r.player), text: (r) => r.player },
+  { key: "team", label: "Team", title: "Team", dir: "asc", num: false, sort: (r) => r.team, text: (r) => r.team },
+  { key: "yds", label: "Yds", title: "Rushing yards", dir: "desc", num: true, sort: (r) => r.yds, text: (r) => int(r.yds) },
+  { key: "att", label: "Att", title: "Rushing attempts", dir: "desc", num: true, sort: (r) => r.att, text: (r) => int(r.att) },
+  { key: "ypc", label: "Y/A", title: "Yards per attempt", dir: "desc", num: true, sort: (r) => r.ypc, text: (r) => r.ypc.toFixed(1) },
+  { key: "td", label: "TD", title: "Rushing touchdowns", dir: "desc", num: true, sort: (r) => r.td, text: (r) => int(r.td) },
+  { key: "long", label: "Long", title: "Longest run", dir: "desc", num: true, sort: (r) => r.long, text: (r) => int(r.long) },
+  { key: "r20", label: "20+", title: "Runs of 20 yards or more", dir: "desc", num: true, sort: (r) => r.r20, text: (r) => int(r.r20) },
+  { key: "fd", label: "1st D", title: "Rushing first downs", dir: "desc", num: true, sort: (r) => r.fd, text: (r) => int(r.fd) },
+  { key: "fum", label: "Fum", title: "Rushing fumbles", dir: "desc", num: true, sort: (r) => r.fum, text: (r) => int(r.fum) },
+  { key: "g", label: "G", title: "Games played", dir: "desc", num: true, sort: (r) => r.g, text: (r) => r.g },
+  { key: "ypg", label: "Y/G", title: "Rushing yards per game", dir: "desc", num: true, sort: (r) => r.ypg, text: (r) => r.ypg.toFixed(1) },
+];
+---
+<Base title="Football Almanac: NFL Rushing Leaders by Year" description={`The top three rushers in every NFL season, ${first}–${last}.`}>
+  <article>
+    <header class="measure">
+      <p class="kicker">Football Almanac</p>
+      <h1>NFL Rushing Leaders, Year by Year</h1>
+      <p class="dek">
+        The three players with the most rushing yards in every season from {first} to {last}. The most
+        appearances is {mostCount}, by {most}. Players on the list ran for 2,000 yards {big.length} times.
+      </p>
+    </header>
+
+    <section class="wide" aria-labelledby="rushing">
+      <h2 id="rushing">Top three rushers by season</h2>
+      <p class="hint">Regular season. Select a column heading to sort by it, and again to reverse the order.</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-labelledby="rushing">
+        <table class="data almanac" data-by-season>
+          <thead>
+            <tr>
+              {columns.map((c) => (
+                <th scope="col" class:list={[c.key, { num: c.num }]} aria-sort={c.key === "season" ? "descending" : undefined}>
+                  <button type="button" data-dir={c.dir} title={c.title}>{c.label}<span class="arrow" aria-hidden="true"></span></button>
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((r) => (
+              <tr class:list={{ start: r.firstOfSeason }}>
+                {columns.map((c) => <td class:list={[c.key, { num: c.num }]} data-v={c.sort(r)}>{c.text(r)}</td>)}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="sr-only" role="status" data-status></p>
+      <p class="source">
+        Teams appear under the name they used that season. Y/A: yards per attempt. 20+: runs of 20 yards or more.
+        1st D: rushing first downs. Fum: rushing fumbles. Y/G: yards per game. A dash means the source has no figure. Source: {data.meta.source}.
+      </p>
+    </section>
+  </article>
+</Base>
+
+<style>
+  .hint { font-family: var(--sans); font-size: 14px; color: var(--ink-2); margin-bottom: 14px; }
+  .almanac { white-space: nowrap; }
+  .almanac th { padding: 0; }
+  .almanac th button {
+    appearance: none; border: 0; background: none; color: inherit; font: inherit;
+    letter-spacing: inherit; text-transform: inherit; cursor: pointer;
+    width: 100%; padding: 8px 10px 8px 0; text-align: inherit;
+  }
+  .almanac td { padding-right: 10px; }
+  .almanac th button:hover, .almanac th[aria-sort] { color: var(--ink); }
+  .almanac th button:focus-visible { outline: 2px solid var(--s1); outline-offset: -2px; }
+  .arrow { display: inline-block; width: 1em; text-align: center; }
+  .arrow::after { content: "↕"; opacity: 0.45; }
+  th[aria-sort="ascending"] .arrow::after { content: "↑"; opacity: 1; }
+  th[aria-sort="descending"] .arrow::after { content: "↓"; opacity: 1; }
+  .almanac td.num, .almanac th.num { padding-left: 4px; }
+  .almanac td.num { padding-right: calc(10px + 0.85em); }
+  .almanac td.player { font-weight: 600; }
+  .almanac td.yds { font-weight: 700; }
+
+  /* In year order, rule off each season and print its year once. */
+  .almanac[data-by-season] td { border-bottom: 0; }
+  .almanac[data-by-season] tr.start td { border-top: 1px solid var(--rule); }
+  .almanac[data-by-season] tbody tr:first-child td { border-top: 0; }
+  .almanac[data-by-season] tr.start td.season { font-weight: 700; }
+  .almanac[data-by-season] tr:not(.start) td.season { color: transparent; }
+  .almanac[data-by-season] tbody tr:last-child td { border-bottom: 1px solid var(--rule); }
+
+  /* Keep the player in view while the stats scroll sideways. */
+  @media (max-width: 1000px) {
+    .almanac .player { position: sticky; left: 0; background: var(--page); z-index: 1; }
+    .almanac td.player { box-shadow: 1px 0 0 var(--rule); }
+  }
+</style>
+
+<script>
+  const table = document.querySelector<HTMLTableElement>("table.almanac")!;
+  const body = table.tBodies[0];
+  const heads = [...table.tHead!.rows[0].cells];
+  const status = document.querySelector("[data-status]")!;
+  const original = [...body.rows]; // newest season first, then rank: breaks every tie
+
+  const compare = (a: string, b: string) => {
+    const x = Number(a), y = Number(b);
+    return Number.isNaN(x) || Number.isNaN(y) ? a.localeCompare(b) : x - y;
+  };
+
+  heads.forEach((th, col) => {
+    const btn = th.querySelector("button")!;
+    btn.addEventListener("click", () => {
+      const current = th.getAttribute("aria-sort");
+      const dir = current ? (current === "ascending" ? "desc" : "asc") : btn.dataset.dir;
+      const sign = dir === "asc" ? 1 : -1;
+      const value = (r: HTMLTableRowElement) => r.cells[col].dataset.v ?? "";
+      const sorted = [...original].sort((a, b) => {
+        const x = value(a), y = value(b);
+        if (!x || !y) return x ? -1 : y ? 1 : 0; // missing stats always last
+        return sign * compare(x, y);
+      });
+      body.append(...sorted);
+      heads.forEach((h) => h.removeAttribute("aria-sort"));
+      th.setAttribute("aria-sort", dir === "asc" ? "ascending" : "descending");
+      table.toggleAttribute("data-by-season", col === 0);
+      status.textContent = `Sorted by ${btn.title}, ${dir === "asc" ? "ascending" : "descending"}`;
+    });
+  });
+</script>
